@@ -135,6 +135,12 @@ We are not against forks, but please detach them from our repository. If you do 
 
     No. You should wipe data after changing the GApps brand. Otherwise, you will find that the installed GApps are not recognized.
 
+## Additional Resources
+
+### 3D Models
+
+This repository also includes OpenSCAD files for prototyping measurement devices in the [`3d-models/`](./3d-models/) directory. These are independent of the WSA/Magisk functionality and are provided for hardware prototyping purposes.
+
 ## Credits
 
 - [StoreLib](https://github.com/StoreDev/StoreLib): API for downloading WSA
