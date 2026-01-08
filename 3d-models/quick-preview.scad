@@ -48,6 +48,8 @@ union() {
 }
 
 // Labels (rendered as text on the model)
+// NOTE: Text rendering requires font support in your OpenSCAD installation
+// If text doesn't render, comment out this section - it's optional for visualization
 color("blue") {
     translate([cylinder_diameter/2 + 5, 0, display_position + 10])
         rotate([90, 0, 90])

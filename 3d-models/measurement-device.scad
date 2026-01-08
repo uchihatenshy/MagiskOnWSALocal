@@ -26,6 +26,7 @@ arrow_width = 30;              // Width at the widest point (mm)
 arrow_thickness = 8;           // Thickness of arrow (mm)
 movable_side_gap = 1;          // Gap for movable sides (mm)
 movable_side_thickness = 2;    // Thickness of movable sides (mm)
+gap_clearance = 1;             // Additional clearance for cuts (mm)
 
 // General parameters
 $fn = 100;                     // Resolution (higher = smoother, slower)
@@ -99,12 +100,12 @@ module arrow_tip() {
         
         // Create gaps for movable sides
         // Left gap
-        translate([-arrow_width/2 - 1, -movable_side_gap/2, -arrow_length + 5])
-            cube([arrow_width + 2, movable_side_gap, arrow_length]);
+        translate([-arrow_width/2 - gap_clearance, -movable_side_gap/2, -arrow_length + 5])
+            cube([arrow_width + 2*gap_clearance, movable_side_gap, arrow_length]);
         
         // Right gap  
-        translate([-arrow_width/2 - 1, movable_side_gap/2, -arrow_length + 5])
-            cube([arrow_width + 2, movable_side_gap, arrow_length]);
+        translate([-arrow_width/2 - gap_clearance, movable_side_gap/2, -arrow_length + 5])
+            cube([arrow_width + 2*gap_clearance, movable_side_gap, arrow_length]);
     }
 }
 
@@ -153,10 +154,10 @@ module print_layout() {
         movable_side_component(0);
     
     translate([cylinder_diameter + 10, 30, 0])
-        movable_side_component(1);
+        movable_side_component(true);
 }
 
-module movable_side_component(is_right=0) {
+module movable_side_component(is_right=false) {
     if (is_right) {
         movable_side_right();
     } else {

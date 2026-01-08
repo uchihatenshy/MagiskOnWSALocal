@@ -76,7 +76,14 @@ rotate([0, 90, 0])
 
 ## Print Time Estimates
 
-Based on typical 3D printer settings (0.2mm layer height, 20% infill):
+**Estimated print times based on the following printer settings:**
+- Layer height: 0.2mm
+- Infill: 20%
+- Print speed: 50mm/s
+- Nozzle: 0.4mm
+- Material: PLA
+
+*Note: Times may vary significantly based on your specific printer, settings, and chosen print speed. High quality settings (0.1mm layer height, 30% infill) may double these times.*
 
 | Component | Estimated Print Time | Material Used |
 |-----------|---------------------|---------------|
