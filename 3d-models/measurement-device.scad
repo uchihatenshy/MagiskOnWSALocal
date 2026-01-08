@@ -151,7 +151,7 @@ module print_layout() {
     
     // Movable sides (printed separately)
     translate([cylinder_diameter + 10, -30, 0])
-        movable_side_component(0);
+        movable_side_component(false);
     
     translate([cylinder_diameter + 10, 30, 0])
         movable_side_component(true);
